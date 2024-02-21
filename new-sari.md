@@ -1,0 +1,1 @@
+More than 1 billion sales and more than 550 million people is users 
