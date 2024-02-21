@@ -9,4 +9,5 @@ IP68
 Pim face tini
 features: addict to WiFi 7, 9.5Gnetwork, NFC, doby mama speaker stero
 5.5 inch
+Bitobee OS 
 price $8,849.-
